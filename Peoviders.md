@@ -4,8 +4,8 @@ The Icingamon provider is used to configure hosts to be monitored by Icinga2 ser
 ### Example Usage
 ***
 ```
-# Configure the Icinga2 provider
-provider "icinga2" {
+# Configure the Icingamon provider
+provider "icingamon" {
   api_url                  = "https://192.168.33.5:5665/v1"
   api_user                 = "root"
   api_password             = "icinga"
@@ -13,7 +13,7 @@ provider "icinga2" {
 }
 
 # Configure a host
-resouce "icinga2_host" "web-server" {
+resource "icingamon_host" "web-server" {
   # ...
 }
 ```
@@ -26,7 +26,7 @@ Static credentials can be provided by adding an api_user and api_password in-lin
 
 Usage:
 ```
-provider "icinga2" {
+provider "icingamon" {
   api_url      = "https://192.168.33.5:5665/v1"
   api_user     = "root"
   api_password = "icinga"

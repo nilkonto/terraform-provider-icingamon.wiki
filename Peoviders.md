@@ -1,4 +1,4 @@
-# Icingamon Provider
+# icingamon Provider
 The Icingamon provider is used to configure hosts to be monitored by Icinga2 servers. The provider needs to be configured with the API URL of the Icinga2 server and credentials for an API user with the appropriate permissions.
 
 ### Example Usage
@@ -35,7 +35,7 @@ provider "icingamon" {
 ### Environment variables
 You can provide your credentials via ICINGA2_API_USER and ICINGA2_API_PASSWORD, environment variables, storing your Icinga2 API user and password, respectively. ICINGA2_API_URL and ICINGA2_INSECURE_SKIP_TLS_VERIFY are also used, if applicable:
 ```
-provider "icinga" {}
+provider "icingamon" {}
 ```
 Usage:
 ```
